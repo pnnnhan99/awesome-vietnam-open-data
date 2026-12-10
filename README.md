@@ -1,8 +1,8 @@
 # 🇻🇳 Awesome Vietnam Open Data
 
 [![Total APIs](https://img.shields.io/badge/Total_APIs-7-blue?style=for-the-badge)](https://github.com/awesome-vietnam-open-data/awesome-vietnam-open-data)
-[![Live APIs](https://img.shields.io/badge/Live_APIs-2-brightgreen?style=for-the-badge)](https://github.com/awesome-vietnam-open-data/awesome-vietnam-open-data)
-[![Dead APIs](https://img.shields.io/badge/Dead_APIs-5-red?style=for-the-badge)](https://github.com/awesome-vietnam-open-data/awesome-vietnam-open-data)
+[![Live APIs](https://img.shields.io/badge/Live_APIs-3-brightgreen?style=for-the-badge)](https://github.com/awesome-vietnam-open-data/awesome-vietnam-open-data)
+[![Dead APIs](https://img.shields.io/badge/Dead_APIs-4-red?style=for-the-badge)](https://github.com/awesome-vietnam-open-data/awesome-vietnam-open-data)
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Active-purple?style=for-the-badge&logo=github-actions)](https://github.com/awesome-vietnam-open-data/awesome-vietnam-open-data)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -15,9 +15,9 @@
 | Metric | Value |
 |---|---|
 | Total APIs | 7 |
-| 🟢 Alive | 2 |
-| 🔴 Dead | 5 |
-| Last Updated | 12/9/2026, 9:21:42 AM (GMT+7) |
+| 🟢 Alive | 3 |
+| 🔴 Dead | 4 |
+| Last Updated | 12/10/2026, 1:38:35 PM (GMT+7) |
 
 ---
 
@@ -33,7 +33,7 @@
 
 | API Name | Description | Status | Auth | CORS |
 |---|---|---|---|---|
-| Tỉnh/Thành Phố Việt Nam | API for listing all provinces and cities of Vietnam, incl... | 🔴 Chết | 🔓 Không | Yes |
+| Tỉnh/Thành Phố Việt Nam | API for listing all provinces and cities of Vietnam, incl... | 🟢 Sống | 🔓 Không | Yes |
 | Tra Cứu Địa Chỉ VNPost | Postal code lookup API for Vietnamese address information | 🔴 Chết | 🔓 Không | Unknown |
 | Thống Kê Dân Số | Population statistics data by province/city from the Gene... | 🔴 Chết | 🔓 Không | No |
 
@@ -145,5 +145,5 @@ fetch('https://randomuser.me/api/?results=5')
 </p>
 
 <p align="center">
-  🕐 Last updated: 12/9/2026, 9:21:42 AM
+  🕐 Last updated: 12/10/2026, 1:38:35 PM
 </p>

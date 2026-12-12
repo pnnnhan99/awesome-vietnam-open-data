@@ -17,7 +17,7 @@
 | Total APIs | 7 |
 | 🟢 Alive | 3 |
 | 🔴 Dead | 4 |
-| Last Updated | 12/11/2026, 3:23:00 PM (GMT+7) |
+| Last Updated | 12/12/2026, 3:38:49 PM (GMT+7) |
 
 ---
 
@@ -145,5 +145,5 @@ fetch('https://randomuser.me/api/?results=5')
 </p>
 
 <p align="center">
-  🕐 Last updated: 12/11/2026, 3:23:00 PM
+  🕐 Last updated: 12/12/2026, 3:38:49 PM
 </p>

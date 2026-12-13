@@ -75,5 +75,27 @@
         "cors": "No",
         "category": "Hành chính",
         "codeSnippet": "fetch('https://www.gso.govn.gov.vn/data/population')\n  .then(res => res.text())\n  .then(html => console.log('Dữ liệu dân số:', html.substring(0, 500)));"
+    },
+    {
+        "name": "Vietnam Bank BIN List (Quét QR)",
+        "description": "API miễn phí không cần API key trả về danh sách 55 mã BIN ngân hàng & ví điện tử Việt Nam chuẩn NAPAS 247 (JSON)",
+        "url": "https://quet-qr.com/api/public/catalog?type=banks",
+        "docsUrl": "https://quet-qr.com/api-vietqr",
+        "method": "GET",
+        "auth": false,
+        "cors": "Yes",
+        "category": "Tiện ích/Tài chính",
+        "codeSnippet": "fetch('https://quet-qr.com/api/public/catalog?type=banks')\n  .then(res => res.json())\n  .then(data => console.log(data.banks));\n"
+    },
+    {
+        "name": "VietQR SVG Render API (Quét QR)",
+        "description": "API nhúng trực tiếp ảnh vector SVG mã QR chuyển khoản VietQR chuẩn EMVCo / NAPAS 247 (CORS *, không watermark)",
+        "url": "https://quet-qr.com/api/public/vietqr/svg?bank=VCB&account=0123456789",
+        "docsUrl": "https://quet-qr.com/api-vietqr",
+        "method": "GET",
+        "auth": false,
+        "cors": "Yes",
+        "category": "Tiện ích/Tài chính",
+        "codeSnippet": "const svgUrl = 'https://quet-qr.com/api/public/vietqr/svg?bank=VCB&account=0123456789&amount=150000&note=Thanh+toan';\n// Dùng trực tiếp trong <img src={svgUrl} /> hoặc fetch SVG\n"
     }
 ]
